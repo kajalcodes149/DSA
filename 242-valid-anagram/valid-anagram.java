@@ -1,4 +1,4 @@
-class Solution {
+class Solution {//same frequency but in different order..
     public boolean isAnagram(String s, String t) {
         if(s.length()!=t.length()) return false;
         char [] arr1 = s.toCharArray();
